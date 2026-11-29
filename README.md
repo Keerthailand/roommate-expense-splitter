@@ -77,6 +77,3 @@ Your data is saved in the `data/` folder as `people.csv` and `expenses.csv`.
 └── docs/                  Eisenhower Matrix and System Diagram
 ```
 
-## Docs
-- [Eisenhower Matrix](docs/EISENHOWER_MATRIX.md)
-- [System Diagram](docs/system-diagram.drawio.png)
