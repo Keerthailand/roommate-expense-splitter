@@ -63,6 +63,9 @@ Your data is saved in the `data/` folder as `people.csv` and `expenses.csv`.
 8. Build the Swing window and connect it to the logic
 9. Polish, test, and finish the README
 
+## Video
+https://www.loom.com/share/90455339bd304614b9b25c9de8b813be
+
 ## Project Structure
 ```
 ├── src/
